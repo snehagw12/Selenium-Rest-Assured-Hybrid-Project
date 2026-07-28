@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="9" passed="9" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-27T15:53:11 IST" name="Command line suite" finished-at="2026-01-27T15:54:14 IST" duration-ms="63691">
+    <groups>
+      <group name="ui">
+        <method signature="BooksPageTest.saveBooksWithKeywordJavascript()[pri:0, instance:com.hybrid.automation.testsUI.BooksPageTest@32c726ee]" name="saveBooksWithKeywordJavascript" class="com.hybrid.automation.testsUI.BooksPageTest"/>
+        <method signature="AlertsPageTest.handleConfirmationAlert()[pri:3, instance:com.hybrid.automation.testsUI.AlertsPageTest@e57b96d]" name="handleConfirmationAlert" class="com.hybrid.automation.testsUI.AlertsPageTest"/>
+        <method signature="AlertsPageTest.verifyConfirmAlertOkMessage()[pri:0, instance:com.hybrid.automation.testsUI.AlertsPageTest@e57b96d]" name="verifyConfirmAlertOkMessage" class="com.hybrid.automation.testsUI.AlertsPageTest"/>
+        <method signature="RegistrationFormPageTest.fillStudentRegistrationForm()[pri:0, instance:com.hybrid.automation.testsUI.RegistrationFormPageTest@15d9bc04]" name="fillStudentRegistrationForm" class="com.hybrid.automation.testsUI.RegistrationFormPageTest"/>
+        <method signature="AlertsPageTest.handleSimpleAlert()[pri:1, instance:com.hybrid.automation.testsUI.AlertsPageTest@e57b96d]" name="handleSimpleAlert" class="com.hybrid.automation.testsUI.AlertsPageTest"/>
+        <method signature="AlertsPageTest.handleTimeBasedAlert()[pri:2, instance:com.hybrid.automation.testsUI.AlertsPageTest@e57b96d]" name="handleTimeBasedAlert" class="com.hybrid.automation.testsUI.AlertsPageTest"/>
+        <method signature="AlertsPageTest.handlePromptAlert()[pri:4, instance:com.hybrid.automation.testsUI.AlertsPageTest@e57b96d]" name="handlePromptAlert" class="com.hybrid.automation.testsUI.AlertsPageTest"/>
+      </group> <!-- ui -->
+      <group name="api">
+        <method signature="AccountTest.createUser()[pri:1, instance:com.hybrid.automation.testsAPI.AccountTest@22f31dec]" name="createUser" class="com.hybrid.automation.testsAPI.AccountTest"/>
+        <method signature="AccountTest.generateToken()[pri:2, instance:com.hybrid.automation.testsAPI.AccountTest@22f31dec]" name="generateToken" class="com.hybrid.automation.testsAPI.AccountTest"/>
+      </group> <!-- api -->
+    </groups>
+    <test started-at="2026-01-27T15:53:11 IST" name="Command line test" finished-at="2026-01-27T15:54:14 IST" duration-ms="63691">
+      <class name="com.hybrid.automation.testsUI.RegistrationFormPageTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.hybrid.automation.testsUI.RegistrationFormPageTest@15d9bc04]" started-at="2026-01-27T15:53:11 IST" name="setUp" finished-at="2026-01-27T15:53:18 IST" duration-ms="7388" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="fillStudentRegistrationForm()[pri:0, instance:com.hybrid.automation.testsUI.RegistrationFormPageTest@15d9bc04]" started-at="2026-01-27T15:53:18 IST" name="fillStudentRegistrationForm" description="Verify student registration form submission using Excel-driven data" finished-at="2026-01-27T15:53:22 IST" duration-ms="3495" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fillStudentRegistrationForm -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.hybrid.automation.testsUI.RegistrationFormPageTest@15d9bc04]" started-at="2026-01-27T15:53:22 IST" name="tearDown" finished-at="2026-01-27T15:53:22 IST" duration-ms="85" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=fillStudentRegistrationForm status=SUCCESS method=RegistrationFormPageTest.fillStudentRegistrationForm()[pri:0, instance:com.hybrid.automation.testsUI.RegistrationFormPageTest@15d9bc04] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.hybrid.automation.testsUI.RegistrationFormPageTest -->
+      <class name="com.hybrid.automation.testsUI.AlertsPageTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.hybrid.automation.testsUI.AlertsPageTest@e57b96d]" started-at="2026-01-27T15:53:22 IST" name="setUp" finished-at="2026-01-27T15:53:27 IST" duration-ms="5359" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="handleSimpleAlert()[pri:1, instance:com.hybrid.automation.testsUI.AlertsPageTest@e57b96d]" started-at="2026-01-27T15:53:27 IST" name="handleSimpleAlert" finished-at="2026-01-27T15:53:28 IST" duration-ms="380" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- handleSimpleAlert -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.hybrid.automation.testsUI.AlertsPageTest@e57b96d]" started-at="2026-01-27T15:53:28 IST" name="tearDown" finished-at="2026-01-27T15:53:28 IST" duration-ms="78" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=handleSimpleAlert status=SUCCESS method=AlertsPageTest.handleSimpleAlert()[pri:1, instance:com.hybrid.automation.testsUI.AlertsPageTest@e57b96d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.hybrid.automation.testsUI.AlertsPageTest@e57b96d]" started-at="2026-01-27T15:53:28 IST" name="setUp" finished-at="2026-01-27T15:53:33 IST" duration-ms="5467" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="handleTimeBasedAlert()[pri:2, instance:com.hybrid.automation.testsUI.AlertsPageTest@e57b96d]" started-at="2026-01-27T15:53:33 IST" name="handleTimeBasedAlert" finished-at="2026-01-27T15:53:39 IST" duration-ms="5517" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- handleTimeBasedAlert -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.hybrid.automation.testsUI.AlertsPageTest@e57b96d]" started-at="2026-01-27T15:53:39 IST" name="tearDown" finished-at="2026-01-27T15:53:39 IST" duration-ms="84" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=handleTimeBasedAlert status=SUCCESS method=AlertsPageTest.handleTimeBasedAlert()[pri:2, instance:com.hybrid.automation.testsUI.AlertsPageTest@e57b96d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.hybrid.automation.testsUI.AlertsPageTest@e57b96d]" started-at="2026-01-27T15:53:39 IST" name="setUp" finished-at="2026-01-27T15:53:44 IST" duration-ms="4934" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="handleConfirmationAlert()[pri:3, instance:com.hybrid.automation.testsUI.AlertsPageTest@e57b96d]" started-at="2026-01-27T15:53:44 IST" name="handleConfirmationAlert" finished-at="2026-01-27T15:53:44 IST" duration-ms="349" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- handleConfirmationAlert -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.hybrid.automation.testsUI.AlertsPageTest@e57b96d]" started-at="2026-01-27T15:53:44 IST" name="tearDown" finished-at="2026-01-27T15:53:44 IST" duration-ms="78" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=handleConfirmationAlert status=SUCCESS method=AlertsPageTest.handleConfirmationAlert()[pri:3, instance:com.hybrid.automation.testsUI.AlertsPageTest@e57b96d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.hybrid.automation.testsUI.AlertsPageTest@e57b96d]" started-at="2026-01-27T15:53:44 IST" name="setUp" finished-at="2026-01-27T15:53:57 IST" duration-ms="12632" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyConfirmAlertOkMessage()[pri:0, instance:com.hybrid.automation.testsUI.AlertsPageTest@e57b96d]" started-at="2026-01-27T15:53:57 IST" name="verifyConfirmAlertOkMessage" finished-at="2026-01-27T15:53:57 IST" depends-on-methods="com.hybrid.automation.testsUI.AlertsPageTest.handleConfirmationAlert" duration-ms="441" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyConfirmAlertOkMessage -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.hybrid.automation.testsUI.AlertsPageTest@e57b96d]" started-at="2026-01-27T15:53:57 IST" name="tearDown" finished-at="2026-01-27T15:53:57 IST" duration-ms="77" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyConfirmAlertOkMessage status=SUCCESS method=AlertsPageTest.verifyConfirmAlertOkMessage()[pri:0, instance:com.hybrid.automation.testsUI.AlertsPageTest@e57b96d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.hybrid.automation.testsUI.AlertsPageTest@e57b96d]" started-at="2026-01-27T15:53:57 IST" name="setUp" finished-at="2026-01-27T15:54:03 IST" duration-ms="5543" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="handlePromptAlert()[pri:4, instance:com.hybrid.automation.testsUI.AlertsPageTest@e57b96d]" started-at="2026-01-27T15:54:03 IST" name="handlePromptAlert" finished-at="2026-01-27T15:54:03 IST" duration-ms="440" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- handlePromptAlert -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.hybrid.automation.testsUI.AlertsPageTest@e57b96d]" started-at="2026-01-27T15:54:03 IST" name="tearDown" finished-at="2026-01-27T15:54:03 IST" duration-ms="78" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=handlePromptAlert status=SUCCESS method=AlertsPageTest.handlePromptAlert()[pri:4, instance:com.hybrid.automation.testsUI.AlertsPageTest@e57b96d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.hybrid.automation.testsUI.AlertsPageTest -->
+      <class name="com.hybrid.automation.testsAPI.AccountTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.hybrid.automation.testsAPI.AccountTest@22f31dec]" started-at="2026-01-27T15:53:11 IST" name="setUp" finished-at="2026-01-27T15:53:11 IST" duration-ms="232" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="createUser()[pri:1, instance:com.hybrid.automation.testsAPI.AccountTest@22f31dec]" started-at="2026-01-27T15:54:10 IST" name="createUser" finished-at="2026-01-27T15:54:12 IST" duration-ms="2238" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createUser -->
+        <test-method signature="generateToken()[pri:2, instance:com.hybrid.automation.testsAPI.AccountTest@22f31dec]" started-at="2026-01-27T15:54:12 IST" name="generateToken" finished-at="2026-01-27T15:54:14 IST" depends-on-methods="com.hybrid.automation.testsAPI.AccountTest.createUser" duration-ms="1917" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- generateToken -->
+      </class> <!-- com.hybrid.automation.testsAPI.AccountTest -->
+      <class name="com.hybrid.automation.testsUI.BooksPageTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.hybrid.automation.testsUI.BooksPageTest@32c726ee]" started-at="2026-01-27T15:54:03 IST" name="setUp" finished-at="2026-01-27T15:54:10 IST" duration-ms="6410" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="saveBooksWithKeywordJavascript()[pri:0, instance:com.hybrid.automation.testsUI.BooksPageTest@32c726ee]" started-at="2026-01-27T15:54:10 IST" name="saveBooksWithKeywordJavascript" finished-at="2026-01-27T15:54:10 IST" duration-ms="360" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- saveBooksWithKeywordJavascript -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.hybrid.automation.testsUI.BooksPageTest@32c726ee]" started-at="2026-01-27T15:54:10 IST" name="tearDown" finished-at="2026-01-27T15:54:10 IST" duration-ms="69" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=saveBooksWithKeywordJavascript status=SUCCESS method=BooksPageTest.saveBooksWithKeywordJavascript()[pri:0, instance:com.hybrid.automation.testsUI.BooksPageTest@32c726ee] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.hybrid.automation.testsUI.BooksPageTest -->
+    </test> <!-- Command line test -->
+  </suite> <!-- Command line suite -->
+</testng-results>

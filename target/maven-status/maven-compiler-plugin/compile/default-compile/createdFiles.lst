@@ -1,0 +1,6 @@
+com/hybrid/automationpackage/utils/SeleniumUtilities.class
+com/hybrid/automationpackage/utils/ExtentManager.class
+com/hybrid/automationpackage/pages/RegistrationFormPage.class
+com/hybrid/automationpackage/pages/AlertsPage.class
+com/hybrid/automationpackage/pages/BooksPage.class
+com/hybrid/automationpackage/utils/ScreenshotUtil.class

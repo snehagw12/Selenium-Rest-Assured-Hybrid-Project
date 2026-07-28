@@ -1,0 +1,148 @@
+2026-01-27 20:38:17 [main] INFO  com.hybrid.automation.testsUI.BooksPageTest - Books with keyword 'Javascript':
+2026-01-27 20:38:17 [main] INFO  com.hybrid.automation.testsUI.BooksPageTest - Title: Learning JavaScript Design Patterns
+2026-01-27 20:38:17 [main] INFO  com.hybrid.automation.testsUI.BooksPageTest - Author: Addy Osmani
+2026-01-27 20:38:17 [main] INFO  com.hybrid.automation.testsUI.BooksPageTest - Publisher: O'Reilly Media
+2026-01-27 20:38:17 [main] INFO  com.hybrid.automation.testsUI.BooksPageTest - Title: Programming JavaScript Applications
+2026-01-27 20:38:17 [main] INFO  com.hybrid.automation.testsUI.BooksPageTest - Author: Eric Elliott
+2026-01-27 20:38:17 [main] INFO  com.hybrid.automation.testsUI.BooksPageTest - Publisher: O'Reilly Media
+2026-01-27 20:38:17 [main] INFO  com.hybrid.automation.testsUI.BooksPageTest - Title: Speaking JavaScript
+2026-01-27 20:38:17 [main] INFO  com.hybrid.automation.testsUI.BooksPageTest - Author: Axel Rauschmayer
+2026-01-27 20:38:17 [main] INFO  com.hybrid.automation.testsUI.BooksPageTest - Publisher: O'Reilly Media
+2026-01-27 20:38:17 [main] INFO  com.hybrid.automation.testsUI.BooksPageTest - Title: Eloquent JavaScript, Second Edition
+2026-01-27 20:38:17 [main] INFO  com.hybrid.automation.testsUI.BooksPageTest - Author: Marijn Haverbeke
+2026-01-27 20:38:17 [main] INFO  com.hybrid.automation.testsUI.BooksPageTest - Publisher: No Starch Press
+2026-01-27 20:38:32 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Main widget clicked
+2026-01-27 20:38:32 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Sub widget clicked
+2026-01-27 20:38:32 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Click Me button clicked
+2026-01-27 20:38:32 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Alert message verified: You clicked a button
+2026-01-27 20:38:32 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Alert handled successfully
+2026-01-27 20:38:37 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Main widget clicked
+2026-01-27 20:38:37 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Sub widget clicked
+2026-01-27 20:38:37 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Clicked Timer Alert button, waiting for alert to appear
+2026-01-27 20:38:43 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Alert appeared with message: This alert appeared after 5 seconds
+2026-01-27 20:38:43 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Time-based alert accepted successfully
+2026-01-27 20:38:53 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Main widget clicked
+2026-01-27 20:38:53 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Sub widget clicked
+2026-01-27 20:38:53 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Confirmation alert button clicked
+2026-01-27 20:38:53 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Actual alert message: Do you confirm action?
+2026-01-27 20:38:53 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Alert accepted successfully
+2026-01-27 20:39:03 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Main widget clicked
+2026-01-27 20:39:03 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Sub widget clicked
+2026-01-27 20:39:03 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Prompt alert button clicked
+2026-01-27 20:39:03 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Entered name in prompt alert: Sneha
+2026-01-27 20:39:03 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Prompt alert heading: Alerts
+2026-01-27 20:39:07 [main] INFO  com.hybrid.automation.testsAPI.AccountTest - ===== Starting Create User API Test =====
+2026-01-27 20:39:07 [main] INFO  com.hybrid.automation.testsAPI.AccountTest - Generated username: user_af0a0906
+2026-01-27 20:39:09 [main] INFO  com.hybrid.automation.testsAPI.AccountTest - User created successfully with username: user_af0a0906
+2026-01-27 20:39:09 [main] INFO  com.hybrid.automation.testsAPI.AccountTest - ===== Create User API Test Completed =====
+2026-01-27 20:39:09 [main] INFO  com.hybrid.automation.testsAPI.AccountTest - ===== Starting Generate Token API Test =====
+2026-01-27 20:39:09 [main] INFO  com.hybrid.automation.testsAPI.AccountTest - Generating token for username: user_af0a0906
+2026-01-27 20:39:11 [main] INFO  com.hybrid.automation.testsAPI.AccountTest - Response Status Code: 200
+2026-01-27 20:39:11 [main] INFO  com.hybrid.automation.testsAPI.AccountTest - Token generated successfully for user: user_af0a0906
+2026-01-27 20:39:11 [main] INFO  com.hybrid.automation.testsAPI.AccountTest - Token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyTmFtZSI6InVzZXJfYWYwYTA5MDYiLCJwYXNzd29yZCI6IlRlc3RAMTIzNDUiLCJpYXQiOjE3Njk1MjY1NTB9.h616RRo-GeWVe-PUO9AcbV7XlzNXEjp4LUL2XNNnjAg
+2026-01-27 20:39:11 [main] INFO  com.hybrid.automation.testsAPI.AccountTest - ===== Generate Token API Test Completed =====
+2026-01-27 21:04:49 [main] INFO  com.hybrid.automation.testsUI.BooksPageTest - Books with keyword 'Javascript':
+2026-01-27 21:04:49 [main] INFO  com.hybrid.automation.testsUI.BooksPageTest - Title: Learning JavaScript Design Patterns
+2026-01-27 21:04:49 [main] INFO  com.hybrid.automation.testsUI.BooksPageTest - Author: Addy Osmani
+2026-01-27 21:04:49 [main] INFO  com.hybrid.automation.testsUI.BooksPageTest - Publisher: O'Reilly Media
+2026-01-27 21:04:49 [main] INFO  com.hybrid.automation.testsUI.BooksPageTest - Title: Programming JavaScript Applications
+2026-01-27 21:04:49 [main] INFO  com.hybrid.automation.testsUI.BooksPageTest - Author: Eric Elliott
+2026-01-27 21:04:49 [main] INFO  com.hybrid.automation.testsUI.BooksPageTest - Publisher: O'Reilly Media
+2026-01-27 21:04:49 [main] INFO  com.hybrid.automation.testsUI.BooksPageTest - Title: Speaking JavaScript
+2026-01-27 21:04:49 [main] INFO  com.hybrid.automation.testsUI.BooksPageTest - Author: Axel Rauschmayer
+2026-01-27 21:04:49 [main] INFO  com.hybrid.automation.testsUI.BooksPageTest - Publisher: O'Reilly Media
+2026-01-27 21:04:49 [main] INFO  com.hybrid.automation.testsUI.BooksPageTest - Title: Eloquent JavaScript, Second Edition
+2026-01-27 21:04:49 [main] INFO  com.hybrid.automation.testsUI.BooksPageTest - Author: Marijn Haverbeke
+2026-01-27 21:04:49 [main] INFO  com.hybrid.automation.testsUI.BooksPageTest - Publisher: No Starch Press
+2026-01-27 21:05:04 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Main widget clicked
+2026-01-27 21:05:04 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Sub widget clicked
+2026-01-27 21:05:04 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Click Me button clicked
+2026-01-27 21:05:04 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Alert message verified: You clicked a button
+2026-01-27 21:05:04 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Alert handled successfully
+2026-01-27 21:05:27 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Main widget clicked
+2026-01-27 21:05:27 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Sub widget clicked
+2026-01-27 21:05:27 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Clicked Timer Alert button, waiting for alert to appear
+2026-01-27 21:05:32 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Alert appeared with message: This alert appeared after 5 seconds
+2026-01-27 21:05:32 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Time-based alert accepted successfully
+2026-01-27 21:05:38 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Main widget clicked
+2026-01-27 21:05:39 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Sub widget clicked
+2026-01-27 21:05:39 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Confirmation alert button clicked
+2026-01-27 21:05:39 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Actual alert message: Do you confirm action?
+2026-01-27 21:05:39 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Alert accepted successfully
+2026-01-27 21:05:49 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Main widget clicked
+2026-01-27 21:05:49 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Sub widget clicked
+2026-01-27 21:05:49 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Prompt alert button clicked
+2026-01-27 21:05:49 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Entered name in prompt alert: Sneha
+2026-01-27 21:05:49 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Prompt alert heading: Alerts
+2026-01-27 21:05:49 [main] INFO  com.hybrid.automation.testsAPI.AccountTest - ===== Starting Create User API Test =====
+2026-01-27 21:05:49 [main] INFO  com.hybrid.automation.testsAPI.AccountTest - Generated username: user_456e8afc
+2026-01-27 21:05:51 [main] INFO  com.hybrid.automation.testsAPI.AccountTest - User created successfully with username: user_456e8afc
+2026-01-27 21:05:51 [main] INFO  com.hybrid.automation.testsAPI.AccountTest - ===== Create User API Test Completed =====
+2026-01-27 21:05:51 [main] INFO  com.hybrid.automation.testsAPI.AccountTest - ===== Starting Generate Token API Test =====
+2026-01-27 21:05:51 [main] INFO  com.hybrid.automation.testsAPI.AccountTest - Generating token for username: user_456e8afc
+2026-01-27 21:05:52 [main] INFO  com.hybrid.automation.testsAPI.AccountTest - Response Status Code: 200
+2026-01-27 21:05:53 [main] INFO  com.hybrid.automation.testsAPI.AccountTest - Token generated successfully for user: user_456e8afc
+2026-01-27 21:05:53 [main] INFO  com.hybrid.automation.testsAPI.AccountTest - Token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyTmFtZSI6InVzZXJfNDU2ZThhZmMiLCJwYXNzd29yZCI6IlRlc3RAMTIzNDUiLCJpYXQiOjE3Njk1MjgxNTJ9.p5b4teMBUI_9rj7wbELhIfasW1bzetAAEJ9mD4wSFyg
+2026-01-27 21:05:53 [main] INFO  com.hybrid.automation.testsAPI.AccountTest - ===== Generate Token API Test Completed =====
+2026-02-23 17:38:19 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Main widget clicked
+2026-02-23 17:38:20 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Sub widget clicked
+2026-02-23 17:38:20 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Click Me button clicked
+2026-02-23 17:38:20 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Alert message verified: You clicked a button
+2026-02-23 17:38:20 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Alert handled successfully
+2026-02-23 17:38:24 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Main widget clicked
+2026-02-23 17:38:25 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Sub widget clicked
+2026-02-23 17:38:26 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Clicked Timer Alert button, waiting for alert to appear
+2026-02-23 17:38:31 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Alert appeared with message: This alert appeared after 5 seconds
+2026-02-23 17:38:31 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Time-based alert accepted successfully
+2026-02-23 17:38:36 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Main widget clicked
+2026-02-23 17:38:37 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Sub widget clicked
+2026-02-23 17:38:37 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Confirmation alert button clicked
+2026-02-23 17:38:37 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Actual alert message: Do you confirm action?
+2026-02-23 17:38:37 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Alert accepted successfully
+2026-02-23 17:38:49 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Main widget clicked
+2026-02-23 17:38:49 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Sub widget clicked
+2026-02-23 17:38:50 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Prompt alert button clicked
+2026-02-23 17:38:50 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Entered name in prompt alert: Sneha
+2026-02-23 17:38:50 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Prompt alert heading: Alerts
+2026-02-23 17:39:14 [main] INFO  com.hybrid.automation.testsUI.BooksPageTest - Books with keyword 'Javascript':
+2026-02-23 17:39:14 [main] INFO  com.hybrid.automation.testsAPI.AccountTest - ===== Starting Create User API Test =====
+2026-02-23 17:39:14 [main] INFO  com.hybrid.automation.testsAPI.AccountTest - Generated username: user_643e8123
+2026-02-23 17:39:18 [main] INFO  com.hybrid.automation.testsAPI.AccountTest - User created successfully with username: user_643e8123
+2026-02-23 17:39:18 [main] INFO  com.hybrid.automation.testsAPI.AccountTest - ===== Create User API Test Completed =====
+2026-02-23 17:39:18 [main] INFO  com.hybrid.automation.testsAPI.AccountTest - ===== Starting Generate Token API Test =====
+2026-02-23 17:39:18 [main] INFO  com.hybrid.automation.testsAPI.AccountTest - Generating token for username: user_643e8123
+2026-02-23 17:39:19 [main] INFO  com.hybrid.automation.testsAPI.AccountTest - Response Status Code: 200
+2026-02-23 17:39:20 [main] INFO  com.hybrid.automation.testsAPI.AccountTest - Token generated successfully for user: user_643e8123
+2026-02-23 17:39:20 [main] INFO  com.hybrid.automation.testsAPI.AccountTest - Token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyTmFtZSI6InVzZXJfNjQzZTgxMjMiLCJwYXNzd29yZCI6IlRlc3RAMTIzNDUiLCJpYXQiOjE3NzE4NDg1NTh9.Nw_k56ocv_kg6SDl_Q3nUu7AxzV2rxviSlqmmJWJ2Hk
+2026-02-23 17:39:20 [main] INFO  com.hybrid.automation.testsAPI.AccountTest - ===== Generate Token API Test Completed =====
+2026-04-21 14:49:50 [main] INFO  com.hybrid.automation.testsUI.BooksPageTest - Books with keyword 'Javascript':
+2026-04-21 14:50:07 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Main widget clicked
+2026-04-21 14:50:08 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Sub widget clicked
+2026-04-21 14:50:08 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Click Me button clicked
+2026-04-21 14:50:08 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Alert message verified: You clicked a button
+2026-04-21 14:50:08 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Alert handled successfully
+2026-04-21 14:50:14 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Main widget clicked
+2026-04-21 14:50:14 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Sub widget clicked
+2026-04-21 14:50:15 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Clicked Timer Alert button, waiting for alert to appear
+2026-04-21 14:50:20 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Alert appeared with message: This alert appeared after 5 seconds
+2026-04-21 14:50:20 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Time-based alert accepted successfully
+2026-04-21 14:50:26 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Main widget clicked
+2026-04-21 14:50:26 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Sub widget clicked
+2026-04-21 14:50:27 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Confirmation alert button clicked
+2026-04-21 14:50:27 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Actual alert message: Do you confirm action?
+2026-04-21 14:50:27 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Alert accepted successfully
+2026-04-21 14:50:39 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Main widget clicked
+2026-04-21 14:50:39 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Sub widget clicked
+2026-04-21 14:50:40 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Prompt alert button clicked
+2026-04-21 14:50:40 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Entered name in prompt alert: Sneha
+2026-04-21 14:50:40 [main] INFO  com.hybrid.automation.testsUI.AlertsPageTest - Prompt alert heading: Alerts
+2026-04-21 14:50:40 [main] INFO  com.hybrid.automation.testsAPI.AccountTest - ===== Starting Create User API Test =====
+2026-04-21 14:50:40 [main] INFO  com.hybrid.automation.testsAPI.AccountTest - Generated username: user_d22cdf00
+2026-04-21 14:50:43 [main] INFO  com.hybrid.automation.testsAPI.AccountTest - User created successfully with username: user_d22cdf00
+2026-04-21 14:50:43 [main] INFO  com.hybrid.automation.testsAPI.AccountTest - ===== Create User API Test Completed =====
+2026-04-21 14:50:43 [main] INFO  com.hybrid.automation.testsAPI.AccountTest - ===== Starting Generate Token API Test =====
+2026-04-21 14:50:43 [main] INFO  com.hybrid.automation.testsAPI.AccountTest - Generating token for username: user_d22cdf00
+2026-04-21 14:50:45 [main] INFO  com.hybrid.automation.testsAPI.AccountTest - Response Status Code: 200
+2026-04-21 14:50:46 [main] INFO  com.hybrid.automation.testsAPI.AccountTest - Token generated successfully for user: user_d22cdf00
+2026-04-21 14:50:46 [main] INFO  com.hybrid.automation.testsAPI.AccountTest - Token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyTmFtZSI6InVzZXJfZDIyY2RmMDAiLCJwYXNzd29yZCI6IlRlc3RAMTIzNDUiLCJpYXQiOjE3NzY3NjMyNDV9.popZlVCsg-S4u7Gkaxe55GS1wtasb6wP_n1QtuHkfn4
+2026-04-21 14:50:46 [main] INFO  com.hybrid.automation.testsAPI.AccountTest - ===== Generate Token API Test Completed =====

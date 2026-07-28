@@ -1,0 +1,9 @@
+utils/ConfigReader.class
+com/hybrid/automation/testsUI/AlertsPageTest.class
+com/hybrid/automation/testsUI/RegistrationFormPageTest.class
+com/hybrid/automationpackage/base/BaseTestAPI.class
+com/hybrid/automationpackage/base/BaseTestUI.class
+listeners/ExtentListener.class
+com/hybrid/automation/testsUI/BooksPageTest.class
+com/hybrid/automation/testsAPI/AccountTest.class
+utils/ExcelUtility.class
